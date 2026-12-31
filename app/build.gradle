@@ -2,7 +2,7 @@ plugins { id "com.android.application" }
 android {
     namespace "com.mops.tapalka"
     compileSdk 34
-    defaultConfig { applicationId "com.mops.tapalka"; minSdk 24; targetSdk 34; versionCode 5; versionName "1.0" }
+    defaultConfig { applicationId "com.mops.tapalka"; minSdk 24; targetSdk 34; versionCode 6; versionName "1.0" }
     signingConfigs {
         debug { storeFile file("tapalka.keystore"); storePassword "tapalka123"; keyAlias "tapalka"; keyPassword "tapalka123" }
     }
